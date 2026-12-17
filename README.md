@@ -7,3 +7,8 @@
 ### ⌨️ Hızlı Yazma Testi  
 **Teknolojiler:** React, CSS, JavaScript, Firestore Database  
 🌐 https://typemaster3.web.app/
+
+---
+## 🌊 Otonom Su Altı Aracının Simülasyon Videosu
+https://github.com/user-attachments/assets/e0a11ba1-5920-4210-96b2-868862b0c092
+
